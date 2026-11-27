@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FunilPro | Agendamento Rápido de Serviços</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+  <header class="border-b border-slate-800 bg-slate-900/80 sticky top-0 z-10 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="#" class="text-xl font-bold tracking-tight text-sky-400">
+        FunilPro
+      </a>
+      <nav class="hidden md:flex gap-6 text-sm text-slate-300">
+        <a href="#servicos" class="hover:text-sky-400 transition">Serviços</a>
+        <a href="#como-funciona" class="hover:text-sky-400 transition">Como Funciona</a>
+        <a href="#agendar" class="hover:text-sky-400 transition">Agendar</a>
+      </nav>
+      <a href="#agendar" class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm px-4 py-2 rounded-lg transition">
+        Agendar Horário
+      </a>
+    </div>
+  </header>
+
+  <section class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-block bg-sky-500/15 text-sky-400 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+        Conversão e Agendamento Digital
+      </span>
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-4">
+        Transforme visitantes em clientes agendados em segundos.
+      </h1>
+      <p class="text-slate-400 text-base md:text-lg mb-8">
+        Estrutura enxuta focada em captação de leads, escolha direta de serviços e confirmação imediata de atendimento sem fricção.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#agendar" class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold px-6 py-3 rounded-lg transition">
+          Solicitar Agendamento
+        </a>
+        <a href="#servicos" class="border border-slate-700 hover:border-slate-500 text-slate-200 font-medium px-6 py-3 rounded-lg transition">
+          Ver Serviços
+        </a>
+      </div>
+    </div>
+
+    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+      <p class="text-xs uppercase tracking-wider text-sky-400 font-semibold">Exemplo de Aplicação • ClimaAuto</p>
+      <h2 class="text-2xl font-bold">Manutenção e Higienização Automotiva</h2>
+      <p class="text-slate-400 text-sm">
+        Modelo adaptado para prestadores de serviço locais: o cliente escolhe o pacote, informa data e contato, e recebe a confirmação na hora.
+      </p>
+      <ul class="text-sm text-slate-300 space-y-2 border-t border-slate-800 pt-4">
+        <li>• Redução de abandono no funil de contato</li>
+        <li>• Seleção automática de serviço com 1 clique</li>
+        <li>• Layout 100% responsivo para tráfego mobile</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="servicos" class="max-w-6xl mx-auto px-4 py-14 border-t border-slate-800">
+    <h2 class="text-3xl font-bold mb-2">Pacotes de Serviço</h2>
+    <p class="text-slate-400 mb-8">Selecione uma opção para preencher o formulário automaticamente.</p>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <article class="bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col justify-between">
+        <div>
+          <h3 class="text-xl font-bold mb-2">Diagnóstico Rápido</h3>
+          <p class="text-slate-400 text-sm mb-4">
+            Avaliação técnica completa do sistema com relatório de prioridades.
+          </p>
+        </div>
+        <div class="flex items-center justify-between pt-4 border-t border-slate-800">
+          <span class="font-bold text-sky-400 text-lg">R$ 89,00</span>
+          <button type="button" data-servico="Diagnóstico Rápido (R$ 89,00)" class="selecionar-servico text-xs bg-slate-800 hover:bg-sky-500 hover:text-slate-950 px-3 py-2 rounded-lg font-medium transition">
+            Agendar este
+          </button>
+        </div>
+      </article>
+
+      <article class="bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col justify-between">
+        <div>
+          <h3 class="text-xl font-bold mb-2">Higienização Completa</h3>
+          <p class="text-slate-400 text-sm mb-4">
+            Limpeza profunda, troca de filtro e eliminação de odores com produto certificado.
+          </p>
+        </div>
+        <div class="flex items-center justify-between pt-4 border-t border-slate-800">
+          <span class="font-bold text-sky-400 text-lg">R$ 149,00</span>
+          <button type="button" data-servico="Higienização Completa (R$ 149,00)" class="selecionar-servico text-xs bg-slate-800 hover:bg-sky-500 hover:text-slate-950 px-3 py-2 rounded-lg font-medium transition">
+            Agendar este
+          </button>
+        </div>
+      </article>
+
+      <article class="bg-slate-900 border border-slate-800 rounded-xl p-6 flex flex-col justify-between">
+        <div>
+          <h3 class="text-xl font-bold mb-2">Revisão Preventiva Pro</h3>
+          <p class="text-slate-400 text-sm mb-4">
+            Pacote completo com recarga, testes de pressão e garantia estendida de 6 meses.
+          </p>
+        </div>
+        <div class="flex items-center justify-between pt-4 border-t border-slate-800">
+          <span class="font-bold text-sky-400 text-lg">R$ 239,00</span>
+          <button type="button" data-servico="Revisão Preventiva Pro (R$ 239,00)" class="selecionar-servico text-xs bg-slate-800 hover:bg-sky-500 hover:text-slate-950 px-3 py-2 rounded-lg font-medium transition">
+            Agendar este
+          </button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="como-funciona" class="max-w-6xl mx-auto px-4 py-14 border-t border-slate-800">
+    <h2 class="text-3xl font-bold mb-8">Como o Funil Funciona</h2>
+    <div class="grid md:grid-cols-3 gap-6 text-sm">
+      <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5">
+        <span class="text-sky-400 font-bold">01. Atração</span>
+        <h3 class="font-semibold text-base mt-1 mb-1">Proposta Clara</h3>
+        <p class="text-slate-400">Headline direta com foco na dor do cliente e chamada para ação imediata.</p>
+      </div>
+      <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5">
+        <span class="text-sky-400 font-bold">02. Seleção</span>
+        <h3 class="font-semibold text-base mt-1 mb-1">Escolha sem Atrito</h3>
+        <p class="text-slate-400">Botões inteligentes preenchem o serviço desejado diretamente no formulário.</p>
+      </div>
+      <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5">
+        <span class="text-sky-400 font-bold">03. Conversão</span>
+        <h3 class="font-semibold text-base mt-1 mb-1">Protocolo Instantâneo</h3>
+        <p class="text-slate-400">Validação dos dados e geração imediata do comprovante de pré-agendamento.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="agendar" class="max-w-3xl mx-auto px-4 py-14 border-t border-slate-800">
+    <h2 class="text-3xl font-bold mb-2">Agendar Atendimento</h2>
+    <p class="text-slate-400 mb-6">Preencha os campos abaixo para reservar seu horário.</p>
+
+    <form id="form-agendamento" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+      <div>
+        <label for="nome" class="block text-sm font-medium mb-1">Nome Completo</label>
+        <input id="nome" type="text" required placeholder="Ex.: Murilo Belli"
+          class="w-full rounded-lg bg-slate-950 border border-slate-700 px-4 py-2.5 text-sm focus:outline-none focus:border-sky-400" />
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-4">
+        <div>
+          <label for="whatsapp" class="block text-sm font-medium mb-1">WhatsApp</label>
+          <input id="whatsapp" type="tel" required placeholder="(11) 99999-9999"
+            class="w-full rounded-lg bg-slate-950 border border-slate-700 px-4 py-2.5 text-sm focus:outline-none focus:border-sky-400" />
+        </div>
+        <div>
+          <label for="data" class="block text-sm font-medium mb-1">Data Preferencial</label>
+          <input id="data" type="date" required
+            class="w-full rounded-lg bg-slate-950 border border-slate-700 px-4 py-2.5 text-sm focus:outline-none focus:border-sky-400" />
+        </div>
+      </div>
+
+      <div>
+        <label for="servico" class="block text-sm font-medium mb-1">Serviço Escolhido</label>
+        <select id="servico" class="w-full rounded-lg bg-slate-950 border border-slate-700 px-4 py-2.5 text-sm focus:outline-none focus:border-sky-400">
+          <option value="Diagnóstico Rápido (R$ 89,00)">Diagnóstico Rápido (R$ 89,00)</option>
+          <option value="Higienização Completa (R$ 149,00)">Higienização Completa (R$ 149,00)</option>
+          <option value="Revisão Preventiva Pro (R$ 239,00)">Revisão Preventiva Pro (R$ 239,00)</option>
+        </select>
+      </div>
+
+      <button type="submit" class="w-full bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold py-3 rounded-lg transition">
+        Confirmar Pré-Agendamento
+      </button>
+    </form>
+
+    <div id="confirmacao-agendamento" class="hidden mt-6 bg-sky-950/60 border border-sky-700 rounded-xl p-5 text-sm text-sky-200"></div>
+  </section>
+
+  <footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-500">
+    FunilPro — Landing page de alta conversão desenvolvida com HTML5, Tailwind CSS e JavaScript.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
